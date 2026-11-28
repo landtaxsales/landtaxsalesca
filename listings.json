@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-22",
+"updated": "2026-11-28",
 "listings": [
 {
 "muni": "City of Ottawa",
@@ -101,7 +101,7 @@
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK22-060",
 "addr": "1686 Highway 3, Delhi",
@@ -114,14 +114,14 @@
 "min": 55113.12,
 "rural": true,
 "id": "norfolk-county-nknk22-060",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 48
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-008",
 "addr": "1387 Thompson Rd E, Waterford",
@@ -134,14 +134,14 @@
 "min": 25611.69,
 "rural": false,
 "id": "norfolk-county-nknk24-008",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.25
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-027",
 "addr": "155 College St W, Waterford",
@@ -154,14 +154,14 @@
 "min": 13737.6,
 "rural": false,
 "id": "norfolk-county-nknk24-027",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.46
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-031",
 "addr": "36 Norfolk St S, Simcoe",
@@ -174,14 +174,14 @@
 "min": 54817.86,
 "rural": false,
 "id": "norfolk-county-nknk24-031",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.06
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-034",
 "addr": "33 Victoria St, Simcoe",
@@ -194,14 +194,14 @@
 "min": 24003.83,
 "rural": false,
 "id": "norfolk-county-nknk24-034",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.35
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-037",
 "addr": "210 Hillside Ave, Vittoria",
@@ -214,14 +214,14 @@
 "min": 46263.48,
 "rural": false,
 "id": "norfolk-county-nknk24-037",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.26
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-039",
 "addr": "60 Bee St, St Williams",
@@ -234,14 +234,14 @@
 "min": 38433.52,
 "rural": false,
 "id": "norfolk-county-nknk24-039",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.23
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK24-040",
 "addr": "215 Concession Rd 1, Port Rowan",
@@ -254,14 +254,14 @@
 "min": 33163.13,
 "rural": true,
 "id": "norfolk-county-nknk24-040",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 1
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-027",
 "addr": "No street address, near Simcoe",
@@ -274,14 +274,14 @@
 "min": 26575.24,
 "rural": true,
 "id": "norfolk-county-nknk25-027",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.51
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-028",
 "addr": "No street address, near Simcoe",
@@ -294,14 +294,14 @@
 "min": 52758.44,
 "rural": true,
 "id": "norfolk-county-nknk25-028",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 58.89
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-035",
 "addr": "207 Main St, Port Dover",
@@ -314,14 +314,14 @@
 "min": 28468.74,
 "rural": false,
 "id": "norfolk-county-nknk25-035",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.11
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-036",
 "addr": "8 John St, Port Dover",
@@ -334,14 +334,14 @@
 "min": 39996.66,
 "rural": false,
 "id": "norfolk-county-nknk25-036",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.18
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-037",
 "addr": "No street address, Port Dover",
@@ -354,14 +354,15 @@
 "min": 23637.2,
 "rural": true,
 "id": "norfolk-county-nknk25-037",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 4.33,
+"water": "Marked waterfront on Long Point Bay in the County's property detail sheet"
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-033",
 "addr": "11C Glenwood St, Port Dover",
@@ -374,14 +375,14 @@
 "min": 27758.26,
 "rural": false,
 "id": "norfolk-county-nknk25-033",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.07
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-040",
 "addr": "2332 Highway 24 E, Simcoe",
@@ -394,14 +395,14 @@
 "min": 26163.6,
 "rural": true,
 "id": "norfolk-county-nknk25-040",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 9
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-041",
 "addr": "6 Ironwood St, Simcoe",
@@ -414,14 +415,14 @@
 "min": 33072.89,
 "rural": false,
 "id": "norfolk-county-nknk25-041",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.1
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-050",
 "addr": "1075 Charlotteville Rd 8, Simcoe",
@@ -434,14 +435,14 @@
 "min": 34622.48,
 "rural": true,
 "id": "norfolk-county-nknk25-050",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 28.03
 },
 {
 "muni": "Norfolk County",
 "county": "Norfolk",
 "close": "2026-12-09",
 "contact": "Rob Fleming, Tax Collector · 519-426-5870 x8154",
-"src": "https://www.norfolkcounty.ca/TaxSale",
+"src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-46-november-14-2026/sale-land-tax-arrears-public-tender",
 "status": "open",
 "file": "NKNK25-054",
 "addr": "972 Highway 59, Port Rowan",
@@ -454,14 +455,14 @@
 "min": 41265.93,
 "rural": true,
 "id": "norfolk-county-nknk25-054",
-"note": "Gazette notice link to follow once the issue is online."
+"acres": 0.25
 },
 {
 "muni": "Township of Addington Highlands",
 "county": "Lennox & Addington",
 "close": "2026-12-10",
 "contact": "Christine Reed, Clerk-Treasurer · 613-336-2286",
-"src": "https://www.addingtonhighlands.ca",
+"src": "https://addingtonhighlands.ca/public-notice-sale-of-land-by-public-tender-2/",
 "status": "open",
 "addr": "Highway 7, Kaladar (no number)",
 "lat": 44.65,
@@ -480,7 +481,7 @@
 "county": "Lennox & Addington",
 "close": "2026-12-10",
 "contact": "Christine Reed, Clerk-Treasurer · 613-336-2286",
-"src": "https://www.addingtonhighlands.ca",
+"src": "https://addingtonhighlands.ca/public-notice-sale-of-land-by-public-tender-2/",
 "status": "open",
 "addr": "18933 Highway 41, Cloyne",
 "lat": 44.81,
@@ -499,7 +500,7 @@
 "county": "Lennox & Addington",
 "close": "2026-12-10",
 "contact": "Christine Reed, Clerk-Treasurer · 613-336-2286",
-"src": "https://www.addingtonhighlands.ca",
+"src": "https://addingtonhighlands.ca/public-notice-sale-of-land-by-public-tender-2/",
 "status": "open",
 "addr": "19682 Highway 41, Cloyne",
 "lat": 44.85,
@@ -519,7 +520,7 @@
 "close": "2026-11-26",
 "contact": "Dianne Quinn, Clerk-Treasurer · 705-568-8951",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "25-02",
 "addr": "55 McPherson St., Dobie",
 "lat": 48.08,
@@ -538,7 +539,7 @@
 "close": "2026-11-25",
 "contact": "Julie Allen, Treasurer · 705-898-2294 x204",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "addr": "1326 Mayer Rd, Noelville",
 "lat": 46.14,
 "lon": -80.42,
@@ -556,7 +557,7 @@
 "close": "2026-11-25",
 "contact": "Julie Allen, Treasurer · 705-898-2294 x204",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "addr": "29 Zettler Bay Rd S",
 "lat": 46.08,
 "lon": -80.3,
@@ -659,7 +660,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "result",
 "file": "SETY25-014",
 "addr": "1967 Gratrix Rd, Waubaushene",
 "lat": 44.765,
@@ -670,7 +671,9 @@
 "assessed": 27000,
 "min": 7835.25,
 "rural": true,
-"id": "tay-sety25-014"
+"id": "tay-sety25-014",
+"tenders": 36,
+"sold": 55150
 },
 {
 "muni": "Township of Tay",
@@ -678,7 +681,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "result",
 "file": "SETY25-017",
 "addr": "Waubaushene (no civic address)",
 "lat": 44.755,
@@ -689,7 +692,9 @@
 "assessed": 17200,
 "min": 7657.33,
 "rural": false,
-"id": "tay-sety25-017"
+"id": "tay-sety25-017",
+"tenders": 1,
+"sold": 8101
 },
 {
 "muni": "Township of Tay",
@@ -697,7 +702,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "result",
 "file": "SETY25-018",
 "addr": "Waubaushene (no civic address)",
 "lat": 44.775,
@@ -708,7 +713,8 @@
 "assessed": 27000,
 "min": 9266.87,
 "rural": true,
-"id": "tay-sety25-018"
+"id": "tay-sety25-018",
+"tenders": 0
 },
 {
 "muni": "Township of Tay",
@@ -716,7 +722,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "result",
 "file": "SETY25-021",
 "addr": "39 Dock Lane, Port McNicoll",
 "lat": 44.748,
@@ -728,7 +734,9 @@
 "min": 26375.99,
 "water": "Legal description references a water lot",
 "rural": false,
-"id": "tay-sety25-021"
+"id": "tay-sety25-021",
+"tenders": 8,
+"note": "Not sold: redeemed by the owner after the tender opening, per the Township's results."
 },
 {
 "muni": "Township of Tay",
@@ -758,7 +766,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "cancelled",
 "file": "SETY25-028",
 "addr": "51 Maple St, Victoria Harbour",
 "lat": 44.751,
@@ -769,7 +777,9 @@
 "assessed": 143000,
 "min": 25464.47,
 "rural": false,
-"id": "tay-sety25-028"
+"id": "tay-sety25-028",
+"cancelSrc": "https://tay.ca/media/sfjbhgsf/results-of-nov-25-2026-tax-sale.pdf",
+"cancelNote": "Marked cancelled in the Township of Tay's results of the Nov 25, 2026 sale."
 },
 {
 "muni": "Township of Tay",
@@ -777,7 +787,7 @@
 "close": "2026-11-25",
 "contact": "Rebecca Faithfull, Deputy Treasurer · 705-534-7248 x226",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "result",
 "file": "SETY25-031",
 "addr": "Victoria Harbour (no civic address)",
 "lat": 44.738,
@@ -788,7 +798,9 @@
 "assessed": 10200,
 "min": 8590.0,
 "rural": true,
-"id": "tay-sety25-031"
+"id": "tay-sety25-031",
+"tenders": 2,
+"sold": 10255
 },
 {
 "muni": "Township of Tay",
@@ -838,7 +850,7 @@
 "close": "2026-11-25",
 "contact": "Line Webster, CAO-Treasurer · 705-785-3479 x102",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-02",
 "addr": "1356 Cloudslee Rd., Bruce Mines",
 "lat": 46.33,
@@ -857,7 +869,7 @@
 "close": "2026-11-26",
 "contact": "Lisa Gatto, Taxation Revenue · 519-822-1260 x3473",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-83",
 "addr": "184 Dawson Rd., Guelph",
 "lat": 43.555,
@@ -877,7 +889,7 @@
 "close": "2026-11-26",
 "contact": "Sonya Larsen, Treasurer · 705-273-2313 x321",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-27",
 "addr": "715 Gleason Ave., Holtyre",
 "lat": 48.47,
@@ -896,7 +908,7 @@
 "close": "2026-11-26",
 "contact": "Sonya Larsen, Treasurer · 705-273-2313 x321",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-28",
 "addr": "647 Edward Ave., Holtyre",
 "lat": 48.465,
@@ -915,7 +927,7 @@
 "close": "2026-11-26",
 "contact": "Sonya Larsen, Treasurer · 705-273-2313 x321",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-29",
 "addr": "649 Edward Ave., Holtyre",
 "lat": 48.462,
@@ -934,7 +946,7 @@
 "close": "2026-11-26",
 "contact": "Joel Stapley, Treasurer · 289-213-7419",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-04",
 "addr": "5 Cotter St., Moosonee",
 "lat": 51.275,
@@ -1099,7 +1111,7 @@
 "close": "2026-11-25",
 "contact": "Jacinthe Rochon, Treasurer · 705-853-4536 x203",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-45-november-7-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-15",
 "addr": "379 Chamberlin Rd., Markstay",
 "lat": 46.49,
@@ -1118,7 +1130,7 @@
 "close": "2026-12-02",
 "contact": "311 or 519-255-2489",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-45-november-7-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "cancelled",
 "addr": "3285 Morris Dr, Windsor",
 "lat": 42.268,
 "lon": -83.02,
@@ -1128,7 +1140,9 @@
 "assessed": 187000,
 "min": 38046.61,
 "rural": false,
-"id": "windsor-3285-morris-dr-windsor"
+"id": "windsor-3285-morris-dr-windsor",
+"cancelSrc": "https://citywindsor.ca/documents/city-hall/taxes-and-assessment/Tax%20Sale%20Docs/Property%20Listing%20(FORM%206)%20Update%20Nov%2026%202026.pdf",
+"cancelNote": "Marked cancelled in the City of Windsor's updated sale notice (Nov 26, 2026)."
 },
 {
 "muni": "City of Windsor",
@@ -1226,7 +1240,7 @@
 "close": "2026-12-02",
 "contact": "311 or 519-255-2489",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-45-november-7-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "cancelled",
 "addr": "9070 Conway Crt, Windsor",
 "lat": 42.305,
 "lon": -82.905,
@@ -1236,7 +1250,9 @@
 "assessed": 90000,
 "min": 24306.95,
 "rural": false,
-"id": "windsor-9070-conway-crt-windsor"
+"id": "windsor-9070-conway-crt-windsor",
+"cancelSrc": "https://citywindsor.ca/documents/city-hall/taxes-and-assessment/Tax%20Sale%20Docs/Property%20Listing%20(FORM%206)%20Update%20Nov%2026%202026.pdf",
+"cancelNote": "Marked cancelled in the City of Windsor's updated sale notice (Nov 26, 2026)."
 },
 {
 "muni": "City of Windsor",
@@ -1316,7 +1332,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-01",
 "addr": "No street address (Pt Lot 1, Con 7)",
 "lat": 44.075,
@@ -1337,7 +1353,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-03",
 "addr": "12 Davidge Dr., Port Perry",
 "lat": 44.108,
@@ -1356,7 +1372,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-04",
 "addr": "52 Percy Cres., Port Perry",
 "lat": 44.098,
@@ -1375,7 +1391,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-05",
 "addr": "Portview Rd., Scugog",
 "lat": 44.118,
@@ -1394,7 +1410,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-06",
 "addr": "111 Summit Dr., Caesarea",
 "lat": 44.158,
@@ -1413,7 +1429,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-07",
 "addr": "87 Summit Dr., Caesarea",
 "lat": 44.152,
@@ -1432,7 +1448,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-09",
 "addr": "3675 Durham Regional Rd. 57, Caesarea",
 "lat": 44.172,
@@ -1451,7 +1467,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-10",
 "addr": "3751 Proutt Rd., Nestleton Station",
 "lat": 44.205,
@@ -1470,7 +1486,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-11",
 "addr": "7 Wingrove Lane, Nestleton Station",
 "lat": 44.215,
@@ -1489,7 +1505,7 @@
 "close": "2026-11-26",
 "contact": "Laura E. Barta, Treasurer · 905-985-7346 x109",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "file": "24-12",
 "addr": "3 Prosser Ave., Nestleton",
 "lat": 44.19,
@@ -1508,7 +1524,7 @@
 "close": "2026-11-26",
 "contact": "Virginia Phanenhour, Clerk-Treasurer · 613-758-2061",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-44-october-31-2026/sale-land-tax-arrears-public-tender",
-"status": "open",
+"status": "closed",
 "addr": "257 Elwoods Rd., Palmer Rapids",
 "lat": 45.3,
 "lon": -77.53,
@@ -1737,7 +1753,7 @@
 "close": "2026-09-09",
 "contact": "Trent Lakes municipal office",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-33-august-15-2026/sale-land-tax-arrears-public-tender",
-"status": "closed",
+"status": "result",
 "addr": "7 Fire Route 92, Harvey",
 "lat": 44.58,
 "lon": -78.4,
@@ -1749,7 +1765,9 @@
 "legal": "Lot 75 Plan 33, Harvey",
 "rural": false,
 "id": "trent-lakes-7-fire-route-92-harvey",
-"note": "Within the Official Plan Mississauga River special policy area and flood-susceptible lands; frontage not stated."
+"note": "Within the Official Plan Mississauga River special policy area and flood-susceptible lands; frontage not stated. Unofficial results posted by the Municipality: second-highest tender $101,000.50.",
+"tenders": 12,
+"sold": 126505
 },
 {
 "muni": "Municipality of Trent Lakes",
@@ -1757,7 +1775,7 @@
 "close": "2026-09-09",
 "contact": "Trent Lakes municipal office",
 "src": "https://www.ontario.ca/document/ontario-gazette-volume-159-issue-33-august-15-2026/sale-land-tax-arrears-public-tender",
-"status": "closed",
+"status": "cancelled",
 "addr": "50 Fire Route 309B, Pencil Lake",
 "lat": 44.75,
 "lon": -78.33,
@@ -1769,7 +1787,9 @@
 "pin": "28322-0061",
 "legal": "Lot 7 Plan 26 Cavendish; road allowance E/S Pencil Lake",
 "rural": true,
-"id": "trent-lakes-50-fire-route-309b-penci"
+"id": "trent-lakes-50-fire-route-309b-penci",
+"cancelSrc": "https://www.trentlakes.ca/government/finance-and-taxation/tax-information/tax-sales/",
+"cancelNote": "Redeemed before the sale, per the Municipality of Trent Lakes tax sales page (Nov 2026)."
 },
 {
 "muni": "Dysart et al",
